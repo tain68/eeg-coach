@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "EEG Coach",
+    "slug": "eeg-coach",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "sdkVersion": "52.0.0",
+    "platforms": ["ios", "android"],
+    "plugins": [
+      "expo-dev-client"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSBluetoothAlwaysUsageDescription": "EEG device connection for real-time coaching",
+        "NSBluetoothPeripheralUsageDescription": "EEG device connection for real-time coaching"
+      }
+    },
+    "android": {
+      "permissions": [
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    }
+  }
+}
